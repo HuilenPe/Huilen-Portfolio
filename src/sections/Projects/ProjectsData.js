@@ -11,10 +11,10 @@ export const projects = [
     slug: "aldo-pena",
     title: "Aldo Peña — Archivo Artístico Digital",
     description:
-      "Diseño UX/UI y desarrollo frontend de un archivo artístico digital para preservar, organizar y explorar obra, trayectoria y documentación.",
+      "Diseño UX/UI y desarrollo frontend de un archivo artístico digital bilingüe que conecta obras, trayectoria profesional y documentación histórica.",
     img: photoAldo,
-    demo: "https://aldo-pena-web.vercel.app/",
-    github: "https://github.com/HuilenPe/aldo-pena-web",
+    demo: "https://xn--aldopea-9za.com/",
+    github: "",
     figma: "",
 
     details: {
@@ -41,10 +41,10 @@ export const projects = [
 
       context: {
         problema:
-          "Las obras, los proyectos profesionales y la información biográfica necesitan formas distintas de presentación. El reto fue definir qué secciones y fichas requería cada contenido y cómo facilitar su consulta.",
+          "El reto fue transformar materiales artísticos, biográficos y documentales de distinta naturaleza en un archivo digital coherente, navegable y ampliable, preservando el contexto histórico de cada registro.",
 
         objetivo:
-          "Permitir que los visitantes recorran las obras por categoría, consulten sus imágenes y metadatos, y exploren la trayectoria y la práctica profesional del artista. El archivo está pensado para los siguientes públicos:",
+          "Facilitar la consulta de obras, proyectos y documentos históricos, establecer relaciones entre ellos y construir una plataforma capaz de crecer progresivamente. El archivo está pensado para los siguientes públicos:",
 
         usuario: [
           "Personas interesadas en la obra y trayectoria del artista",
@@ -66,7 +66,7 @@ export const projects = [
         sitemap: {
           title: "Arquitectura para una trayectoria extensa",
           description:
-            "La navegación distingue Biografía, Obras, Práctica y Legado y Archivo. Dentro de Obras y Práctica, las categorías permiten pasar de una vista general a las piezas y proyectos concretos. Legado y Archivo permanece como una sección pendiente de contenido.",
+            "La arquitectura organiza el contenido en seis áreas: Inicio, Biografía, Obras, Prácticas, Legado y Archivo, y Contacto. Legado y Archivo amplía la experiencia mediante publicaciones, homenajes, documentación pedagógica y referencias históricas.",
           img: "/images/aldo/aldo-sitemap.png",
         },
 
@@ -80,12 +80,14 @@ export const projects = [
         responsive: {
           title: "React y Supabase: del modelo de datos a la interfaz",
           description:
-            "La interfaz en React consulta Supabase para recuperar los datos del archivo. Cada obra se relaciona con su categoría, sus imágenes y sus registros de exposiciones. Los archivos de imagen se sirven desde Supabase Storage. La sección de Práctica dispone de consultas propias para sus proyectos y documentación.",
+            "La plataforma combina una arquitectura modular en React con un modelo de datos relacional en PostgreSQL. Supabase gestiona registros, metadatos y relaciones, mientras que Supabase Storage aloja recursos multimedia. Los servicios de datos se mantienen separados de los componentes de interfaz y del contenido editorial.",
           dataModelImg: "/images/aldo/aldo-artwork-data-model.png",
 
           technologies: [
-            "React",
-            "React Router",
+            "React 19",
+            "React Router 7",
+            "Vite 8",
+            "PostgreSQL",
             "Supabase",
             "Supabase Storage",
             "i18next",
@@ -97,12 +99,14 @@ export const projects = [
         eyebrow: "Detalle de obra",
         title: "Consultar una pieza sin abandonar el recorrido",
         description:
-          "El detalle de cada obra se consulta en un modal dentro del archivo. Permite recorrer imágenes y avanzar a la obra anterior o siguiente, además de consultar los metadatos disponibles. La obra seleccionada queda reflejada en la URL para poder compartir un enlace directo a esa pieza.",
+          "El detalle de cada obra permite explorar imágenes, metadatos, estudios preparatorios y documentación asociada sin abandonar el archivo. La navegación entre piezas y los enlaces directos preservan el contexto de exploración. Determinadas obras incorporan referencias bidireccionales con publicaciones históricas.",
         items: [
           "Navegación continua",
           "Galería de imágenes",
           "Metadatos",
           "Teclado + swipe",
+          "Documentación vinculada",
+          "Referencias cruzadas",
         ],
         image: "/images/aldo/aldo-artwork-modal-desktop.png",
         alt: "Detalle de una pintura con galería de imágenes, técnica, medidas y navegación entre obras",
@@ -117,10 +121,65 @@ export const projects = [
   "categoryAlt": "Sección móvil de Curaduría y Diseño Expositivo con tarjetas de categorías"
 },
 
+      sections: [
+        {
+          "id": "legacy-archive",
+          "eyebrow": "Archivo y memoria",
+          "title": "Más allá del catálogo artístico",
+          "description": "La sección Legado y Archivo amplía el catálogo de obras mediante contenidos editoriales y documentales que permiten comprender la trayectoria del artista desde diferentes perspectivas.",
+          "items": [
+            "Un legado vivo",
+            "Herencia de saberes",
+            "Acervo documental (en preparación)",
+            "Publicaciones y referencias"
+          ],
+          "image": "/images/aldo/aldo-legacy-archive-desktop.webp",
+          "alt": "Página Legado y Archivo con cuatro categorías de exploración del archivo artístico.",
+          "caption": "Legado y Archivo — Arquitectura de información y diseño editorial."
+        },
+        {
+          "id": "documentary-connections",
+          "eyebrow": "Relaciones documentales",
+          "title": "Un archivo conectado",
+          "description": "La documentación deja de funcionar como contenido aislado. Las referencias bidireccionales conectan determinadas obras con las publicaciones históricas que las contextualizan. La instalación Desplazamiento 0.1.0 y su referencia en La Nación (2016) ejemplifican este recorrido entre registros.",
+          "items": [
+            "Documentación asociada a las obras",
+            "Publicaciones y referencias históricas",
+            "Navegación bidireccional entre registros"
+          ],
+          "images": [
+            {
+              "src": "/images/aldo/aldo-artwork-reference-desktop.webp",
+              "alt": "Detalle de la instalación Desplazamiento 0.1.0 con acceso a la nota de prensa relacionada.",
+              "caption": "01 — De la obra a la publicación. Acceso contextual a la documentación periodística desde el detalle de la instalación."
+            },
+            {
+              "src": "/images/aldo/aldo-publication-reference-desktop.webp",
+              "alt": "Registro de la publicación de La Nación de 2016 con acceso a la instalación relacionada.",
+              "caption": "02 — De la publicación a la obra. Acceso a la instalación relacionada desde el registro documental."
+            }
+          ]
+        },
+        {
+          "id": "technical-quality",
+          "eyebrow": "Calidad técnica",
+          "title": "Una plataforma preparada para evolucionar",
+          "description": "La implementación incorpora internacionalización, navegación mediante teclado, gestión del foco, preferencias de movimiento reducido, carga diferida de páginas y metadatos SEO. Las auditorías finales de accesibilidad y rendimiento forman parte de la fase de consolidación.",
+          "technologies": [
+            "Accessibility",
+            "i18next",
+            "SEO",
+            "Lazy loading",
+            "React",
+            "Supabase"
+          ]
+        }
+      ],
+
       result: {
-        title: "Estado actual del archivo",
+        title: "Un archivo digital en evolución",
         content:
-          "La implementación incluye un archivo de obras con categorías y ordenación, fichas con imágenes y metadatos, y una sección de práctica multidisciplinar con proyectos y documentación asociada. Las consultas de obras y práctica están conectadas a Supabase. El archivo continúa en desarrollo: la sección Legado y Archivo todavía muestra una pantalla de próxima disponibilidad.",
+          "La arquitectura principal, el catálogo artístico, las prácticas profesionales y las funcionalidades documentales están implementados. El proyecto se encuentra en fase de consolidación de su primera versión estable, con revisiones de accesibilidad, rendimiento e indexación pendientes de cierre. La incorporación de nuevos materiales continuará como parte de la evolución del archivo.",
       },
 
       learnings: [

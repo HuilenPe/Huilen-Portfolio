@@ -56,7 +56,7 @@
     "openProject": "Open {{name}} in a new tab",
     "cards": {
       "aldo": {
-        "category": "Digital artist archive"
+        "category": "Digital art archive"
       },
       "equinox": {
         "category": "Corporate website redesign"
@@ -66,7 +66,7 @@
   "caseStudies": {
     "aldo-pena": {
       "title": "Aldo Peña — Digital Artist Archive",
-      "description": "UX/UI design and frontend development of a digital artist archive to preserve, organise and explore artworks, career history and documentation.",
+      "description": "UX/UI design and frontend development of a bilingual digital art archive connecting artworks, professional practice and historical documentation.",
       "details": {
         "hero": {
           "title": "Aldo Peña — Digital Artist Archive",
@@ -78,8 +78,8 @@
           "content": "The project began as a website to bring together and showcase Aldo Peña’s work. The variety of material —artworks, teaching, professional practice and historical documentation— led to a broader proposal for a digital archive."
         },
         "context": {
-          "problema": "Artworks, professional projects and biographical information need different forms of presentation. The challenge was to define the sections and detail views each type of content required and make them easy to explore.",
-          "objetivo": "Enable visitors to browse artworks by category, consult their images and metadata, and explore the artist’s career and professional practice. The archive is intended for the following audiences:",
+          "problema": "The challenge was to transform diverse artistic, biographical and documentary materials into a coherent, navigable and scalable digital archive while preserving the historical context of each record.",
+          "objetivo": "Make artworks, projects and historical documents accessible, establish relationships between them and build a platform capable of growing over time. The archive is intended for the following audiences:",
           "usuario": [
             "People interested in the artist’s work and career",
             "Researchers and people working in the arts and cultural sector",
@@ -97,7 +97,7 @@
         "process": {
           "sitemap": {
             "title": "Architecture for an extensive career",
-            "description": "Navigation separates Biography, Works, Practice, and Legacy and Archive. Within Works and Practice, categories lead from an overview to individual artworks and projects. Legacy and Archive remains a section awaiting content."
+            "description": "The information architecture organises content into six main areas: Home, Biography, Works, Practice, Legacy and Archive, and Contact. Legacy and Archive extends the experience through publications, tributes, teaching documentation and historical references."
           },
           "interaction": {
             "title": "Explore the work while keeping its context",
@@ -105,24 +105,26 @@
           },
           "responsive": {
             "title": "React and Supabase: from data model to interface",
-            "description": "The React interface queries Supabase to retrieve archive data. Each artwork is linked to its category, images and exhibition records. Image files are served from Supabase Storage. The Practice section has its own queries for projects and documentation."
+            "description": "The platform combines a modular React architecture with a relational PostgreSQL data model. Supabase manages records, metadata and relationships, while Supabase Storage hosts multimedia assets. Data services are kept separate from interface components and editorial content."
           }
         },
         "artworkExperience": {
           "eyebrow": "Artwork detail",
           "title": "Explore a piece without leaving the archive",
-          "description": "Each artwork can be explored in a modal within the archive. Visitors can browse images, move to the previous or next artwork, and consult the available metadata. The selected artwork is reflected in the URL so a direct link to that piece can be shared.",
+          "description": "Each artwork detail allows visitors to explore images, metadata, preparatory studies and associated documentation without leaving the archive. Navigation between artworks and direct links preserve the browsing context. Selected artworks include bidirectional references to historical publications.",
           "items": [
             "Continuous navigation",
             "Image gallery",
             "Metadata",
-            "Keyboard + swipe"
+            "Keyboard + swipe",
+            "Linked documentation",
+            "Cross-references"
           ],
           "alt": "Painting detail with an image gallery, technique, dimensions and navigation between artworks"
         },
         "result": {
-          "title": "Current state of the archive",
-          "content": "The implementation includes an artwork archive with categories and sorting, artwork details with images and metadata, and a multidisciplinary practice section with projects and associated documentation. Artwork and practice queries are connected to Supabase. The archive remains in development: the Legacy and Archive section currently displays a coming-soon page."
+          "title": "An evolving digital archive",
+          "content": "The core architecture, artwork catalogue, professional practice sections and documentary features have been implemented. The project is consolidating its first stable release, with accessibility, performance and indexing reviews still pending. New materials will continue to be incorporated as the archive evolves."
         },
         "learnings": [
           "Designing for large volumes of content means thinking about relationships and architecture before screens.",
@@ -134,7 +136,61 @@
           "description": "The Practice page presents the artist’s interdisciplinary work. These views show its introduction and the Curatorial and Exhibition Design section, with access to its categories.",
           "heroAlt": "Mobile Practice introduction with a photograph and an overview of the artist’s interdisciplinary work",
           "categoryAlt": "Mobile Curatorial and Exhibition Design section with category cards"
-        }
+        },
+        "sections": [
+          {
+            "id": "legacy-archive",
+            "eyebrow": "Archive and memory",
+            "title": "Beyond the artwork catalogue",
+            "description": "The Legacy and Archive section extends the artwork catalogue through editorial and documentary content, offering different perspectives on the artist's career.",
+            "items": [
+              "A living legacy",
+              "Knowledge heritage",
+              "Documentary archive (in preparation)",
+              "Publications and references"
+            ],
+            "image": "/images/aldo/aldo-legacy-archive-desktop.webp",
+            "alt": "Legacy and Archive page featuring four categories for exploring the artistic archive.",
+            "caption": "Legacy and Archive — Information architecture and editorial design."
+          },
+          {
+            "id": "documentary-connections",
+            "eyebrow": "Documentary connections",
+            "title": "A connected archive",
+            "description": "Documentation is no longer treated as isolated content. Bidirectional references connect selected artworks with the historical publications that contextualise them. The installation Desplazamiento 0.1.0 and its reference in La Nación (2016) illustrate this navigation between records.",
+            "items": [
+              "Documentation associated with artworks",
+              "Publications and historical references",
+              "Bidirectional navigation between records"
+            ],
+            "images": [
+              {
+                "src": "/images/aldo/aldo-artwork-reference-desktop.webp",
+                "alt": "Detail of the Desplazamiento 0.1.0 installation with access to the related press article.",
+                "caption": "01 — From artwork to publication. Contextual access to press documentation from the installation detail."
+              },
+              {
+                "src": "/images/aldo/aldo-publication-reference-desktop.webp",
+                "alt": "La Nación publication record from 2016 with access to the related installation.",
+                "caption": "02 — From publication to artwork. Access to the related installation from the documentary record."
+              }
+            ]
+          },
+          {
+            "id": "technical-quality",
+            "eyebrow": "Technical quality",
+            "title": "A platform designed to evolve",
+            "description": "The implementation incorporates internationalisation, keyboard navigation, focus management, reduced-motion preferences, lazy-loaded pages and SEO metadata. Final accessibility and performance audits remain part of the consolidation phase.",
+            "technologies": [
+              "Accessibility",
+              "i18next",
+              "SEO",
+              "Lazy loading",
+              "React",
+              "Supabase"
+            ]
+          }
+        ]
       }
     },
     "equinox": {
@@ -163,7 +219,7 @@
     "backArrow": "← Back to projects",
     "digitalProject": "Digital project",
     "role": "UX/UI Design · Frontend Development",
-    "aldoSummary": "Design and development of a digital archive bringing together Aldo Peña’s work and career.",
+    "aldoSummary": "Design and development of a bilingual digital art archive connecting artworks, professional practice and historical documentation.",
     "equinoxSummary": "Redesign and development of the Equinox corporate website, from the first Figma concepts to launch.",
     "aldoPracticeAlt": "Aldo Peña’s Practice page: visual communication, curatorial work and exhibition design",
     "visitWebsite": "Visit website",

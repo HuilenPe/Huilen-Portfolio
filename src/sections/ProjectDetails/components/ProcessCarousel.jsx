@@ -29,6 +29,47 @@ function ProcessCarousel({ process, projectTitle }) {
     },
   ].filter((slide) => slide.title)
 
+  // Adapt carousel height to the active slide on mobile.
+  useEffect(() => {
+    const container = processRef.current
+
+    if (!container) return
+    if (!container.closest('[id="aldo-pena"]')) return
+
+    const mediaQuery = window.matchMedia("(max-width: 767px)")
+    const slide = container.children[activeSlide]
+
+    if (!slide) return
+
+    function updateHeight() {
+      if (!mediaQuery.matches) {
+        container.style.removeProperty("height")
+        return
+      }
+
+      const computed = window.getComputedStyle(container)
+      const padding =
+        parseFloat(computed.paddingTop) +
+        parseFloat(computed.paddingBottom)
+
+      container.style.height =
+        `${Math.ceil(slide.getBoundingClientRect().height + padding)}px`
+    }
+
+    const observer = new ResizeObserver(updateHeight)
+
+    observer.observe(slide)
+    mediaQuery.addEventListener("change", updateHeight)
+
+    updateHeight()
+
+    return () => {
+      observer.disconnect()
+      mediaQuery.removeEventListener("change", updateHeight)
+      container.style.removeProperty("height")
+    }
+  }, [activeSlide])
+
   function scrollToSlide(index) {
     const container = processRef.current
 

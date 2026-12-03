@@ -5,6 +5,7 @@ import styles from "./ProjectDetails.module.css"
 import Button from "../../components/UI/Button/button"
 import ProcessCarousel from "./components/ProcessCarousel"
 import BookingFlow from "./components/BookingFlow"
+import CaseStudySection from "./components/CaseStudySection"
 
 function ProjectDetails({ project }) {
   const { t } = useTranslation()
@@ -36,7 +37,7 @@ function ProjectDetails({ project }) {
       description:
         t("caseUI.aldoSummary"),
       image: "/images/aldo/aldo-practice-desktop.png",
-      url: "https://xn--aldopea-9za.com/",
+      url: project.demo,
     },
     equinox: {
       title: "Equinox",
@@ -355,6 +356,14 @@ function ProjectDetails({ project }) {
             )}
 
             {/* PROJECT CLOSING */}
+            {/* ADDITIONAL CASE STUDY SECTIONS */}
+            {project.details.sections?.map((section) => (
+              <CaseStudySection
+                key={section.id}
+                section={section}
+              />
+            ))}
+
             {(project.details.result ||
               project.details.learnings?.length > 0) && (
               <div className={styles.projectClosing}>

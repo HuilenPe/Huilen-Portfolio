@@ -1633,3 +1633,240 @@
     object-fit: initial;
   }
 }
+
+
+/* REUSABLE CASE STUDY SECTIONS */
+.caseStudySection {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2rem;
+  margin-top: 5rem;
+}
+
+.caseStudySectionContent {
+  min-width: 0;
+  max-width: 720px;
+}
+
+.caseStudySectionContent h3 {
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.caseStudySectionContent p {
+  color: var(--text-medium);
+  line-height: 1.7;
+}
+
+.caseStudySectionItems {
+  margin: 1.25rem 0 0;
+  padding-left: 1.2rem;
+  color: var(--text-medium);
+  line-height: 1.7;
+}
+
+.caseStudySectionItems li + li {
+  margin-top: 0.5rem;
+}
+
+.caseStudySectionFigure {
+  min-width: 0;
+  width: 100%;
+  margin: 0;
+}
+
+.caseStudySectionFigure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+}
+
+.caseStudySectionFigure figcaption {
+  margin-top: 0.75rem;
+  color: var(--text-medium);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+@media (min-width: 768px) {
+  .caseStudySection {
+    gap: 2.5rem;
+    margin-top: 6rem;
+  }
+}
+
+
+/* ALDO — CONSISTENT SECTION SPACING */
+
+.details[id="aldo-pena"] {
+  --case-section-gap: 5rem;
+}
+
+/* Main case study blocks */
+.details[id="aldo-pena"] > :is(
+  .caseHeader,
+  .origin,
+  .gridTwo,
+  .detailBlock,
+  .carousel,
+  .processBlock,
+  .practiceShowcase,
+  .caseStudySection,
+  .projectClosing
+) {
+  margin-block: 0;
+}
+
+/* Consistent spacing between consecutive blocks */
+.details[id="aldo-pena"] > :is(
+  .caseHeader,
+  .origin,
+  .gridTwo,
+  .detailBlock,
+  .carousel,
+  .processBlock,
+  .practiceShowcase,
+  .caseStudySection
+) + :is(
+  .origin,
+  .gridTwo,
+  .detailBlock,
+  .carousel,
+  .processBlock,
+  .practiceShowcase,
+  .caseStudySection,
+  .projectClosing
+) {
+  margin-top: var(--case-section-gap);
+}
+
+/* Remove accumulated section padding */
+.details[id="aldo-pena"] > :is(
+  .origin,
+  .carousel,
+  .practiceShowcase,
+  .caseStudySection
+) {
+  padding: 0;
+}
+
+/* Carousel internal spacing */
+.details[id="aldo-pena"] .carousel .process {
+  margin-block: 0;
+}
+
+.details[id="aldo-pena"] .carousel .processBlock:not(:last-child) {
+  margin-bottom: 2.5rem;
+}
+
+@media (max-width: 767px) {
+  .details[id="aldo-pena"] .carousel .processBlock:not(:last-child) {
+    margin-bottom: 2rem;
+  }
+}
+
+.details[id="aldo-pena"] .carousel .processDots {
+  margin-bottom: 0;
+}
+
+/* Text and visual content */
+.details[id="aldo-pena"] .processText {
+  margin-bottom: 1.5rem;
+}
+
+.details[id="aldo-pena"] .caseStudySection {
+  gap: 1.5rem;
+}
+
+/* Closing section */
+.details[id="aldo-pena"] .projectClosing {
+  padding-top: 2rem;
+  gap: 2rem;
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  .details[id="aldo-pena"] {
+    --case-section-gap: 3.5rem;
+  }
+
+  .details[id="aldo-pena"] .projectClosing {
+    padding-top: 1.5rem;
+    gap: 2rem;
+  }
+}
+
+/* ALDO — ORIGIN INNER SPACING */
+.details[id="aldo-pena"] > .origin {
+  padding-block: 0.75rem;
+}
+
+/* REUSABLE CASE STUDY GALLERY */
+.caseStudyGallery {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2rem;
+  min-width: 0;
+  width: 100%;
+}
+
+@media (max-width: 767px) {
+  .caseStudyGallery {
+    gap: 1.5rem;
+  }
+}
+
+
+/* CASE STUDIES — ACCESSIBLE SECONDARY TEXT */
+.details {
+  --text-medium: #6b6b6b;
+}
+
+
+/* ALDO — MOBILE PROCESS NATURAL IMAGE HEIGHT */
+@media (max-width: 767px) {
+  .details[id="aldo-pena"] .carousel .process {
+    align-items: flex-start;
+  }
+
+  .details[id="aldo-pena"] .carousel .process > .processBlock > .processText {
+    flex: 0 0 auto;
+  }
+
+  .details[id="aldo-pena"] .carousel .process > .processBlock > .processImage {
+    flex: 0 0 auto;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .details[id="aldo-pena"] .carousel .dataModelFigure {
+    flex: 0 0 auto;
+    height: auto;
+  }
+
+  .details[id="aldo-pena"] .carousel .dataModelFigure a {
+    flex: 0 0 auto;
+  }
+
+  .details[id="aldo-pena"] .carousel .dataModelFigure img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+
+/* ALDO — MOBILE ADAPTIVE CAROUSEL HEIGHT */
+@media (max-width: 767px) {
+  .details[id="aldo-pena"] .carousel .process {
+    overflow-y: hidden;
+    box-sizing: border-box;
+    padding-bottom: 1rem;
+  }
+
+  .details[id="aldo-pena"] .carousel .process > .processBlock {
+    margin-bottom: 0;
+  }
+}
