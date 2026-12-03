@@ -5,6 +5,8 @@ import mockupDashboardScreen from "/images/Dashboard.png";
 import photoAldo from "/images/aldo/aldo_bg_card.png";
 import aldoHero from "/images/aldo/aldo-pena-hero.png";
 
+import casaDePapel from "./data/casaDePapel.js";
+
 export const projects = [
   {
     id: "aldo-pena",
@@ -225,6 +227,8 @@ export const projects = [
       },
     },
   },
+
+  casaDePapel,
 
   {
     id: "health-client",

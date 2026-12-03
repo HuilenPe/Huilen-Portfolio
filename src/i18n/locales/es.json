@@ -60,7 +60,14 @@
       },
       "equinox": {
         "category": "Rediseño web corporativo"
+      },
+      "casaDePapel": {
+        "category": "Comercio electrónico y experiencia de marca",
+        "role": "Product Thinking · UX/UI Design"
       }
+    },
+    "status": {
+      "inProgress": "En desarrollo"
     }
   },
   "caseUI": {

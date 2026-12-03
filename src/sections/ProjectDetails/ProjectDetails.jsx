@@ -26,7 +26,7 @@ function ProjectDetails({ project }) {
     }
   }, [project?.id])
 
-  const SectionHeading = project?.id === "equinox" ? "h2" : "h3"
+  const SectionHeading = ["equinox", "casa-de-papel"].includes(project?.id) ? "h2" : "h3"
 
   if (!project?.details) return null
 
@@ -52,7 +52,9 @@ function ProjectDetails({ project }) {
 
   const cover = covers[project.id] || {
     title: project.details.hero?.title || project.title,
-    category: t("caseUI.digitalProject"),
+    category: t(
+      project.presentation?.categoryKey || "caseUI.digitalProject"
+    ),
     description: project.details.hero?.subtitle,
     image: project.details.hero?.mockup,
     url: project.demo,
@@ -71,6 +73,11 @@ function ProjectDetails({ project }) {
               <div className={styles.caseIntro}>
                 <div>
                   <p className={styles.caseCategory}>{cover.category}</p>
+                  {project.presentation?.statusKey && (
+                    <span className={styles.projectStatus}>
+                      {t(project.presentation.statusKey)}
+                    </span>
+                  )}
                   <h1
                     ref={titleRef}
                     tabIndex={-1}
@@ -83,9 +90,11 @@ function ProjectDetails({ project }) {
                 <div className={styles.caseSummary}>
                   <p>{cover.description}</p>
                   <p className={styles.caseRole}>
-                    {covers[project.id]
-                      ? t("caseUI.role")
-                      : project.details.hero?.tags?.join(" · ")}
+                    {project.presentation?.roleKey
+                      ? t(project.presentation.roleKey)
+                      : covers[project.id]
+                        ? t("caseUI.role")
+                        : project.details.hero?.tags?.join(" · ")}
                   </p>
 
                   <div className={styles.caseLinks}>

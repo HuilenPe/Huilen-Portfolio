@@ -28,7 +28,7 @@ function Projects() {
           {projects
             .filter((project) => project.visible !== false)
             .map((project) => {
-              const presentation = cardPresentation[project.id]
+              const presentation = project.presentation || cardPresentation[project.id]
               const name = presentation?.name || project.title
               const internalHref = project.details && project.slug
                 ? `/projects/${project.slug}`
@@ -37,6 +37,7 @@ function Projects() {
 
               const content = (
                 <>
+                  {(presentation?.image || project.img) && (
                   <div className={styles.imageWrapper}>
                     <img
                       src={presentation?.image || project.img}
@@ -46,8 +47,14 @@ function Projects() {
                       decoding="async"
                     />
                   </div>
+                  )}
 
                   <div className={styles.content}>
+                    {presentation?.statusKey && (
+                      <span className={styles.projectStatus}>
+                        {t(presentation.statusKey)}
+                      </span>
+                    )}
                     <div className={styles.heading}>
                       <h3>{name}</h3>
                       {(internalHref || externalHref) && (
@@ -64,7 +71,9 @@ function Projects() {
                     </p>
 
                     {presentation && (
-                      <p className={styles.role}>{t("projects.role")}</p>
+                      <p className={styles.role}>
+                        {t(presentation.roleKey || "projects.role")}
+                      </p>
                     )}
                   </div>
                 </>

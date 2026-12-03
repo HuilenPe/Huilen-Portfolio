@@ -60,7 +60,14 @@
       },
       "equinox": {
         "category": "Corporate website redesign"
+      },
+      "casaDePapel": {
+        "category": "E-commerce & Brand Experience",
+        "role": "Product Thinking · UX/UI Design"
       }
+    },
+    "status": {
+      "inProgress": "Work in progress"
     }
   },
   "caseStudies": {
@@ -208,6 +215,104 @@
         "result": {
           "title": "A redesigned website, now live",
           "content": "Equinox’s rebuilt corporate website is live, with Home, About and Contact adapted for desktop and mobile. My contribution covered the process from the initial wireframes to the published React interface."
+        }
+      }
+    },
+    "casa-de-papel": {
+      "title": "Casa de Papel",
+      "description": "Product strategy and UX/UI design for an e-commerce experience focused on handcrafted bookbinding and editorial creation.",
+      "details": {
+        "hero": {
+          "title": "Casa de Papel",
+          "subtitle": "Designing a digital experience that connects handcrafted products, custom orders and the brand's cultural activities."
+        },
+        "origin": {
+          "eyebrow": "How the project began",
+          "title": "From a handcrafted project to a digital experience.",
+          "content": "Casa de Papel is a handcrafted bookbinding and editorial project. The brief is to define a digital presence that supports product sales, custom enquiries and communication of the brand's activities and values."
+        },
+        "context": {
+          "problema": "The challenge is to integrate commercial, editorial and communication needs into a coherent experience without losing the project's handcrafted identity.",
+          "objetivo": "Define a digital architecture that facilitates product discovery and purchasing, custom orders and exploration of Casa de Papel's activities.",
+          "usuario": [
+            "People interested in handcrafted and editorial products",
+            "Customers looking for custom-made products",
+            "People interested in the brand's activities and events"
+          ]
+        },
+        "approach": {
+          "decisiones": [
+            "Prioritise the shop and custom orders as commercial journeys.",
+            "Separate direct purchases from enquiries requiring personal assistance.",
+            "Integrate events and brand storytelling into the information architecture.",
+            "Define requirements and user journeys before addressing visual design.",
+            "Consider Tiendanube as the platform for future implementation."
+          ]
+        },
+        "sections": [
+          {
+            "id": "discovery-strategy",
+            "eyebrow": "Discovery & Strategy",
+            "title": "Understanding the business before designing",
+            "description": "The initial phase focuses on understanding the brand's needs, identifying priorities and translating findings into product requirements and decisions.",
+            "items": [
+              "Project Overview",
+              "Stakeholder Interview",
+              "Key Findings",
+              "Open Questions",
+              "Decision Log",
+              "Product Requirements"
+            ],
+            "technologies": [
+              "Stakeholder Research",
+              "Product Strategy",
+              "Requirements Definition"
+            ]
+          },
+          {
+            "id": "information-architecture",
+            "eyebrow": "Information Architecture",
+            "title": "Organising an experience around different goals",
+            "description": "The information architecture separates commercial journeys from informational and editorial content, providing access to the shop, custom orders, brand identity, events and contact.",
+            "technologies": [
+              "Sitemap",
+              "Content Hierarchy",
+              "Navigation Design"
+            ]
+          },
+          {
+            "id": "user-flows",
+            "eyebrow": "User Flows",
+            "title": "Defining journeys before designing screens",
+            "description": "The main journeys are structured around user intent, distinguishing purchasing, enquiries and exploration.",
+            "items": [
+              "Product discovery, product details and shopping cart",
+              "Custom order enquiries",
+              "Exploration of upcoming events",
+              "Contact and general enquiries"
+            ],
+            "technologies": [
+              "User Flows",
+              "Interaction Design",
+              "E-commerce UX"
+            ]
+          },
+          {
+            "id": "wireframing",
+            "eyebrow": "Low-fidelity Wireframes",
+            "title": "From architecture to interface",
+            "description": "Desktop wireframes explore content hierarchy, navigation and primary actions before introducing visual identity decisions. This phase provides a foundation for reviewing user journeys and preparing their adaptation to mobile devices.",
+            "technologies": [
+              "Figma",
+              "Wireframing",
+              "Layout Design",
+              "UX Design"
+            ]
+          }
+        ],
+        "result": {
+          "title": "A digital product in progress",
+          "content": "The project is currently in the UX/UI design phase. Product strategy, information architecture and the main user journeys form the foundation of the desktop wireframes. Upcoming stages include mobile adaptation, visual identity exploration, the design system and preparation for implementation in Tiendanube."
         }
       }
     }
