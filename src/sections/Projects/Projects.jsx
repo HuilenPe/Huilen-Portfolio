@@ -7,6 +7,7 @@ const cardPresentation = {
   "aldo-pena": {
     name: "Aldo Peña",
     categoryKey: "projects.cards.aldo.category",
+    statusKey: "projects.status.inProgress",
     image: "/images/aldo/aldo_bg_card.png",
   },
   equinox: {
@@ -38,23 +39,26 @@ function Projects() {
               const content = (
                 <>
                   {(presentation?.image || project.img) && (
-                  <div className={styles.imageWrapper}>
-                    <img
-                      src={presentation?.image || project.img}
-                      alt=""
-                      className={styles.img}
-                      loading="lazy"
-                      decoding="async"
-                    />
-                  </div>
+                    <div className={styles.imageWrapper}>
+                      <img
+                        src={presentation?.image || project.img}
+                        alt=""
+                        className={styles.img}
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </div>
                   )}
 
                   <div className={styles.content}>
-                    {presentation?.statusKey && (
-                      <span className={styles.projectStatus}>
-                        {t(presentation.statusKey)}
-                      </span>
-                    )}
+                    <div className={styles.statusSlot}>
+                      {presentation?.statusKey && (
+                        <span className={styles.projectStatus}>
+                          {t(presentation.statusKey)}
+                        </span>
+                      )}
+                    </div>
+
                     <div className={styles.heading}>
                       <h3>{name}</h3>
                       {(internalHref || externalHref) && (

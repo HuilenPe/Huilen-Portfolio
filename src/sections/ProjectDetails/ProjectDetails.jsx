@@ -157,8 +157,28 @@ function ProjectDetails({ project }) {
                 </span>
 
                 <div className={styles.originGrid}>
-                  <h3>{project.details.origin.title}</h3>
-                  <p>{project.details.origin.content}</p>
+                  {project.details.origin.image ? (
+                    <>
+                      <div className={styles.originText}>
+                        <h3>{project.details.origin.title}</h3>
+                        <p>{project.details.origin.content}</p>
+                      </div>
+
+                      <figure className={styles.originFigure}>
+                        <img
+                          src={project.details.origin.image}
+                          alt={project.details.origin.alt || ""}
+                          loading="lazy"
+                          decoding="async"
+                        />
+                      </figure>
+                    </>
+                  ) : (
+                    <>
+                      <h3>{project.details.origin.title}</h3>
+                      <p>{project.details.origin.content}</p>
+                    </>
+                  )}
                 </div>
               </div>
             )}

@@ -2,14 +2,14 @@ const casaDePapel = {
   id: "casa-de-papel",
   slug: "casa-de-papel",
   type: "case-study",
-  visible: false,
+  visible: true,
   status: "in-progress",
 
   title: "Casa de Papel",
   description:
     "Estrategia de producto y diseño UX/UI de una experiencia de comercio electrónico para una marca de encuadernación artesanal y creación editorial.",
 
-  img: "",
+  img: "/images/casa-de-papel/casa-de-papel-cover.webp",
   demo: "",
   github: "",
   figma: "",
@@ -19,7 +19,7 @@ const casaDePapel = {
     categoryKey: "projects.cards.casaDePapel.category",
     roleKey: "projects.cards.casaDePapel.role",
     statusKey: "projects.status.inProgress",
-    image: "",
+    image: "/images/casa-de-papel/casa-de-papel-cover.webp",
   },
 
   details: {
@@ -36,6 +36,8 @@ const casaDePapel = {
     },
 
     origin: {
+      image: "/images/casa-de-papel/casa-de-papel-bookbinding.webp",
+      alt: "Detalle de un libro encuadernado artesanalmente con cubierta rosa y páginas doradas.",
       eyebrow: "El origen del proyecto",
       title:
         "De un proyecto artesanal a una experiencia digital.",
@@ -91,6 +93,9 @@ const casaDePapel = {
 
       {
         id: "information-architecture",
+        image: "/images/casa-de-papel/casa-de-papel-sitemap.webp",
+        alt: "Sitemap de Casa de Papel con las principales secciones y recorridos de navegación.",
+        caption: "Arquitectura de información — Sitemap.",
         eyebrow: "Information Architecture",
         title: "Organizar una experiencia con diferentes objetivos",
         description:
@@ -123,6 +128,9 @@ const casaDePapel = {
 
       {
         id: "wireframing",
+        image: "/images/casa-de-papel/casa-de-papel-purchase.webp",
+        alt: "Wireframes del recorrido de compra de Casa de Papel, desde la tienda hasta el carrito.",
+        caption: "Purchase Experience — Wireframes de escritorio y estados de interacción.",
         eyebrow: "Low-fidelity Wireframes",
         title: "De la arquitectura a la interfaz",
         description:

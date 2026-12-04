@@ -1874,16 +1874,54 @@
 
 /* PROJECT STATUS */
 .projectStatus {
-  display: inline-flex;
-  align-items: center;
-  align-self: flex-start;
-  width: fit-content;
-  padding: 0.3rem 0.65rem;
-  margin-bottom: 0.75rem;
-  border: 1px solid currentColor;
-  border-radius: 4px;
-  color: #6b6b6b;
-  font-size: 0.75rem;
-  font-weight: 500;
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #A63D40;
+  font-size: 0.8rem;
+  font-weight: 600;
   line-height: 1.4;
+}
+
+
+/* CASA DE PAPEL — ORIGIN PHOTOGRAPHY */
+
+.details[id="casa-de-papel"] .originGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(2rem, 5vw, 5rem);
+}
+
+.originText {
+  min-width: 0;
+}
+
+.originText h3 {
+  margin-bottom: 1.25rem;
+}
+
+.originFigure {
+  width: 100%;
+  max-width: 400px;
+  min-width: 0;
+  margin: 0;
+  justify-self: end;
+}
+
+.originFigure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+@media (max-width: 767px) {
+  .details[id="casa-de-papel"] .originGrid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+
+  .originFigure {
+    justify-self: start;
+  }
 }

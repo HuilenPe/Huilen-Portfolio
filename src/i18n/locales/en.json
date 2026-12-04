@@ -229,7 +229,8 @@
         "origin": {
           "eyebrow": "How the project began",
           "title": "From a handcrafted project to a digital experience.",
-          "content": "Casa de Papel is a handcrafted bookbinding and editorial project. The brief is to define a digital presence that supports product sales, custom enquiries and communication of the brand's activities and values."
+          "content": "Casa de Papel is a handcrafted bookbinding and editorial project. The brief is to define a digital presence that supports product sales, custom enquiries and communication of the brand's activities and values.",
+          "alt": "Detail of a handcrafted book with a pink cover and golden pages."
         },
         "context": {
           "problema": "The challenge is to integrate commercial, editorial and communication needs into a coherent experience without losing the project's handcrafted identity.",
@@ -278,7 +279,10 @@
               "Sitemap",
               "Content Hierarchy",
               "Navigation Design"
-            ]
+            ],
+            "image": "/images/casa-de-papel/casa-de-papel-sitemap.webp",
+            "alt": "Casa de Papel sitemap showing the main sections and navigation journeys.",
+            "caption": "Information Architecture — Sitemap."
           },
           {
             "id": "user-flows",
@@ -307,7 +311,10 @@
               "Wireframing",
               "Layout Design",
               "UX Design"
-            ]
+            ],
+            "image": "/images/casa-de-papel/casa-de-papel-purchase.webp",
+            "alt": "Casa de Papel purchase journey wireframes, from product discovery to shopping cart.",
+            "caption": "Purchase Experience — Desktop wireframes and interaction states."
           }
         ],
         "result": {
