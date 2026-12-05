@@ -72,22 +72,51 @@ const casaDePapel = {
     sections: [
       {
         id: "discovery-strategy",
+        galleryDisclosure: "Ver documentación de Discovery & Strategy",
         eyebrow: "Discovery & Strategy",
         title: "Entender el negocio antes de diseñar",
         description:
-          "La primera fase se centra en comprender las necesidades de la marca, identificar sus prioridades y transformar la información obtenida en requisitos y decisiones de producto.",
+          "La estrategia de producto se definió a partir de una entrevista con la responsable de la marca y una auditoría del catálogo existente en Tiendanube. Los hallazgos permitieron establecer prioridades comerciales, criterios de diseño y requisitos funcionales antes de abordar la interfaz.",
+        metrics: [
+          { value: "13", label: "Productos auditados" },
+          { value: "6", label: "Criterios de diseño" },
+          { value: "16", label: "Requisitos definidos" },
+        ],
         items: [
-          "Project Overview",
-          "Stakeholder Interview",
-          "Key Findings",
-          "Open Questions",
-          "Decision Log",
-          "Product Requirements",
+          "Priorizar la venta de cuadernos y libros.",
+          "Simplificar los encargos personalizados mediante contacto directo.",
+          "Normalizar la estructura y los datos del catálogo.",
+          "Definir el alcance inicial y documentar las decisiones de producto.",
+          "Evaluar una arquitectura headless con Tiendanube, pendiente de validación técnica en la tienda.",
         ],
         technologies: [
           "Stakeholder Research",
+          "Catalog Audit",
           "Product Strategy",
           "Requirements Definition",
+        ],
+        galleryLayout: "documents",
+        images: [
+          {
+            src: "/images/casa-de-papel/casa-de-papel-findings.webp",
+            alt: "Seis hallazgos de la entrevista y sus implicaciones para el diseño.",
+            caption: "Interview Findings — De las necesidades a los criterios de diseño.",
+          },
+          {
+            src: "/images/casa-de-papel/casa-de-papel-catalog.webp",
+            alt: "Auditoría de categorías, productos, variantes, precios y stock.",
+            caption: "Catalog Audit — Análisis del catálogo existente.",
+          },
+          {
+            src: "/images/casa-de-papel/casa-de-papel-decisions.webp",
+            alt: "Registro de decisiones confirmadas y su impacto en el diseño.",
+            caption: "Decision Log — Decisiones y trazabilidad.",
+          },
+          {
+            src: "/images/casa-de-papel/casa-de-papel-requirements.webp",
+            alt: "Requisitos de compra, contacto, contenido y catálogo.",
+            caption: "Product Requirements — Definición del alcance funcional.",
+          },
         ],
       },
 
@@ -109,28 +138,192 @@ const casaDePapel = {
 
       {
         id: "user-flows",
+        galleryDisclosure: "Ver los cuatro recorridos de usuario",
         eyebrow: "User Flows",
         title: "Definir los recorridos antes de las pantallas",
         description:
-          "Los principales recorridos se estructuran según la intención del usuario, diferenciando las acciones de compra, consulta y exploración.",
+          "A partir de la arquitectura de información y los requisitos definidos durante Discovery, se diseñaron cuatro recorridos principales. Cada flujo contempla las decisiones del usuario, las alternativas de navegación y los posibles estados de interacción antes de trasladarlos a los wireframes.",
         items: [
-          "Exploración de productos, ficha de producto y carrito",
-          "Solicitud de encargos personalizados",
-          "Exploración de la agenda de actividades",
-          "Contacto y consultas",
+          "Compra: exploración, selección de productos, variantes y carrito.",
+          "Encargos personalizados: identificación de necesidades y contacto.",
+          "Agenda: consulta de eventos y estados sin actividades publicadas.",
+          "Experiencia de marca: descubrimiento del proyecto y del proceso artesanal.",
         ],
         technologies: [
           "User Flows",
           "Interaction Design",
+          "Decision Points",
           "E-commerce UX",
+        ],
+        galleryLayout: "documents",
+        images: [
+          {
+            src: "/images/casa-de-papel/casa-de-papel-flow-purchase.webp",
+            alt: "Diagrama del recorrido de compra, selección de productos y acceso al checkout.",
+            caption: "01 — Purchase Experience",
+          },
+          {
+            src: "/images/casa-de-papel/casa-de-papel-flow-custom-orders.webp",
+            alt: "Diagrama del recorrido de solicitud de encargos personalizados.",
+            caption: "02 — Custom Orders",
+          },
+          {
+            src: "/images/casa-de-papel/casa-de-papel-flow-events.webp",
+            alt: "Diagrama del recorrido de consulta de eventos y actividades.",
+            caption: "03 — Events & Agenda",
+          },
+          {
+            src: "/images/casa-de-papel/casa-de-papel-flow-brand.webp",
+            alt: "Diagrama del recorrido de descubrimiento de la marca y del proceso artesanal.",
+            caption: "04 — Brand Experience",
+          },
         ],
       },
 
       {
         id: "wireframing",
-        image: "/images/casa-de-papel/casa-de-papel-purchase.webp",
-        alt: "Wireframes del recorrido de compra de Casa de Papel, desde la tienda hasta el carrito.",
-        caption: "Purchase Experience — Wireframes de escritorio y estados de interacción.",
+        galleryGroups: [
+          {
+            "id": "purchase",
+            "title": "01 — Recorrido de compra",
+            "images": [
+              {
+                "src": "/images/casa-de-papel/wireframes/purchase/01-home.webp",
+                "alt": "Wireframe de escritorio de Casa de Papel: Inicio.",
+                "caption": "01 — Inicio"
+              },
+              {
+                "src": "/images/casa-de-papel/wireframes/purchase/02-shop.webp",
+                "alt": "Wireframe de escritorio de Casa de Papel: Tienda.",
+                "caption": "02 — Tienda"
+              },
+              {
+                "src": "/images/casa-de-papel/wireframes/purchase/03-product-detail.webp",
+                "alt": "Wireframe de escritorio de Casa de Papel: Ficha de producto.",
+                "caption": "03 — Ficha de producto"
+              },
+              {
+                "src": "/images/casa-de-papel/wireframes/purchase/04-no-variant.webp",
+                "alt": "Wireframe de escritorio de Casa de Papel: Sin variante seleccionada.",
+                "caption": "04 — Sin variante seleccionada"
+              },
+              {
+                "src": "/images/casa-de-papel/wireframes/purchase/05-out-of-stock.webp",
+                "alt": "Wireframe de escritorio de Casa de Papel: Producto sin stock.",
+                "caption": "05 — Producto sin stock"
+              },
+              {
+                "src": "/images/casa-de-papel/wireframes/purchase/06-added-to-cart.webp",
+                "alt": "Wireframe de escritorio de Casa de Papel: Producto añadido al carrito.",
+                "caption": "06 — Producto añadido al carrito"
+              },
+              {
+                "src": "/images/casa-de-papel/wireframes/purchase/07-cart.webp",
+                "alt": "Wireframe de escritorio de Casa de Papel: Carrito.",
+                "caption": "07 — Carrito"
+              },
+              {
+                "src": "/images/casa-de-papel/wireframes/purchase/08-empty-cart.webp",
+                "alt": "Wireframe de escritorio de Casa de Papel: Carrito vacío.",
+                "caption": "08 — Carrito vacío"
+              }
+            ]
+          },
+          {
+            "id": "custom-orders",
+            "title": "02 — Encargos personalizados",
+            "images": [
+              {
+                "src": "/images/casa-de-papel/wireframes/purchase/01-home.webp",
+                "alt": "Wireframe de escritorio de Casa de Papel: Inicio.",
+                "caption": "01 — Inicio"
+              },
+              {
+                "src": "/images/casa-de-papel/wireframes/custom-orders/02-custom-order.webp",
+                "alt": "Wireframe de escritorio de Casa de Papel: Encargos personalizados.",
+                "caption": "02 — Encargos personalizados"
+              },
+              {
+                "src": "/images/casa-de-papel/wireframes/custom-orders/03-contact.webp",
+                "alt": "Wireframe de escritorio de Casa de Papel: Formulario de solicitud.",
+                "caption": "03 — Formulario de solicitud"
+              },
+              {
+                "src": "/images/casa-de-papel/wireframes/custom-orders/04-validation-error.webp",
+                "alt": "Wireframe de escritorio de Casa de Papel: Error de validación.",
+                "caption": "04 — Error de validación"
+              }
+            ]
+          },
+          {
+            "id": "events",
+            "title": "03 — Agenda y eventos",
+            "images": [
+              {
+                "src": "/images/casa-de-papel/wireframes/purchase/01-home.webp",
+                "alt": "Wireframe de escritorio de Casa de Papel: Inicio.",
+                "caption": "01 — Inicio"
+              },
+              {
+                "src": "/images/casa-de-papel/wireframes/events/02-agenda.webp",
+                "alt": "Wireframe de escritorio de Casa de Papel: Agenda.",
+                "caption": "02 — Agenda"
+              },
+              {
+                "src": "/images/casa-de-papel/wireframes/events/03-agenda-empty.webp",
+                "alt": "Wireframe de escritorio de Casa de Papel: Agenda sin eventos.",
+                "caption": "03 — Agenda sin eventos"
+              },
+              {
+                "src": "/images/casa-de-papel/wireframes/contact/02-contact.webp",
+                "alt": "Wireframe de escritorio de Casa de Papel: Contacto.",
+                "caption": "04 — Contacto"
+              }
+            ]
+          },
+          {
+            "id": "brand-discovery",
+            "title": "04 — Experiencia de marca",
+            "images": [
+              {
+                "src": "/images/casa-de-papel/wireframes/purchase/01-home.webp",
+                "alt": "Wireframe de escritorio de Casa de Papel: Inicio.",
+                "caption": "01 — Inicio"
+              },
+              {
+                "src": "/images/casa-de-papel/wireframes/brand-discovery/02-casa-de-papel.webp",
+                "alt": "Wireframe de escritorio de Casa de Papel: Casa de Papel — El proyecto.",
+                "caption": "02 — Casa de Papel — El proyecto"
+              },
+              {
+                "src": "/images/casa-de-papel/wireframes/purchase/02-shop.webp",
+                "alt": "Wireframe de escritorio de Casa de Papel: Tienda.",
+                "caption": "03 — Tienda"
+              },
+              {
+                "src": "/images/casa-de-papel/wireframes/custom-orders/02-custom-order.webp",
+                "alt": "Wireframe de escritorio de Casa de Papel: Encargos personalizados.",
+                "caption": "04 — Encargos personalizados"
+              }
+            ]
+          },
+          {
+            "id": "contact",
+            "title": "05 — Contacto",
+            "images": [
+              {
+                "src": "/images/casa-de-papel/wireframes/purchase/01-home.webp",
+                "alt": "Wireframe de escritorio de Casa de Papel: Inicio.",
+                "caption": "01 — Inicio"
+              },
+              {
+                "src": "/images/casa-de-papel/wireframes/contact/02-contact.webp",
+                "alt": "Wireframe de escritorio de Casa de Papel: Contacto.",
+                "caption": "02 — Contacto"
+              }
+            ]
+          }
+        ],
         eyebrow: "Low-fidelity Wireframes",
         title: "De la arquitectura a la interfaz",
         description:

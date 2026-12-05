@@ -1925,3 +1925,236 @@
     justify-self: start;
   }
 }
+
+/* CASE STUDY — DISCOVERY METRICS */
+
+.caseStudyMetrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin: 2rem 0;
+  padding: 1.5rem 0;
+  border-top: 1px solid #dde0e3;
+  border-bottom: 1px solid #dde0e3;
+}
+
+.caseStudyMetric {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+  gap: 0.4rem;
+  min-width: 0;
+}
+
+.caseStudyMetric dd {
+  margin: 0;
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.caseStudyMetric dt {
+  color: var(--text-medium);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+/* CASE STUDY — DOCUMENT GALLERY */
+
+.documentGallery {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+}
+
+.documentLink {
+  display: block;
+  overflow: hidden;
+  border: 1px solid #dde0e3;
+  border-radius: 10px;
+  cursor: zoom-in;
+}
+
+.documentLink img {
+  border-radius: 0;
+  transition: opacity 180ms ease;
+}
+
+.documentLink:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+@media (min-width: 768px) {
+  .documentGallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .caseStudyMetrics {
+    gap: 0.75rem;
+  }
+
+  .caseStudyMetric dt {
+    font-size: 0.75rem;
+  }
+}
+
+@media (hover: hover) {
+  .documentLink:hover img {
+    opacity: 0.85;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .documentLink img {
+    transition: none;
+  }
+}
+
+/* CASA DE PAPEL — CONSISTENT SECTION SPACING */
+
+.details[id="casa-de-papel"] {
+  --case-section-gap: 5rem;
+}
+
+.details[id="casa-de-papel"] > :is(
+  .caseHeader,
+  .origin,
+  .gridTwo,
+  .detailBlock,
+  .caseStudySection,
+  .projectClosing
+) {
+  margin-block: 0;
+}
+
+.details[id="casa-de-papel"] > :is(
+  .caseHeader,
+  .origin,
+  .gridTwo,
+  .detailBlock,
+  .caseStudySection
+) + :is(
+  .origin,
+  .gridTwo,
+  .detailBlock,
+  .caseStudySection,
+  .projectClosing
+) {
+  margin-top: var(--case-section-gap);
+}
+
+.details[id="casa-de-papel"] .caseStudySection {
+  padding: 0;
+  gap: 2rem;
+}
+
+.details[id="casa-de-papel"] > .origin {
+  padding-block: 0.75rem;
+}
+
+.details[id="casa-de-papel"] .caseStudyGallery {
+  gap: 1.5rem;
+}
+
+.details[id="casa-de-papel"] .projectClosing {
+  padding-top: 2rem;
+  gap: 2rem;
+}
+
+@media (max-width: 767px) {
+  .details[id="casa-de-papel"] {
+    --case-section-gap: 3rem;
+  }
+
+  .details[id="casa-de-papel"] .caseStudySection {
+    gap: 1.5rem;
+  }
+
+  .details[id="casa-de-papel"] .caseStudyGallery {
+    gap: 1rem;
+  }
+
+  .details[id="casa-de-papel"] .projectClosing {
+    padding-top: 1.5rem;
+  }
+}
+
+
+/* REUSABLE CASE STUDY — DISCLOSURE */
+
+.caseStudyDisclosure {
+  min-width: 0;
+  width: 100%;
+  padding: 1.25rem 0;
+  border-top: 1px solid #dce3df;
+}
+
+.caseStudyDisclosure summary {
+  cursor: pointer;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--text-main);
+}
+
+.caseStudyDisclosure[open] summary {
+  margin-bottom: 1.5rem;
+}
+
+.caseStudyDisclosure summary:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+@media (max-width: 767px) {
+  .caseStudyDisclosure {
+    padding: 1rem 0;
+  }
+}
+
+/* CASE STUDY — WIREFRAME GALLERIES */
+
+.wireframeGroups {
+  display: grid;
+  width: 100%;
+  min-width: 0;
+  gap: 0;
+}
+
+.wireframeGallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: 2rem 1.5rem;
+  padding-bottom: 1.5rem;
+}
+
+.wireframeGallery .documentLink {
+  background: #f7f7f7;
+}
+
+.wireframeGallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.wireframeGallery figcaption {
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 1023px) {
+  .wireframeGallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 599px) {
+  .wireframeGallery {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+}

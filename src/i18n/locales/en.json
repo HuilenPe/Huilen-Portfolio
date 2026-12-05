@@ -255,20 +255,58 @@
             "id": "discovery-strategy",
             "eyebrow": "Discovery & Strategy",
             "title": "Understanding the business before designing",
-            "description": "The initial phase focuses on understanding the brand's needs, identifying priorities and translating findings into product requirements and decisions.",
+            "description": "The product strategy was informed by a stakeholder interview and an audit of the existing Tiendanube catalog. The findings helped establish commercial priorities, design criteria and functional requirements before designing the interface.",
             "items": [
-              "Project Overview",
-              "Stakeholder Interview",
-              "Key Findings",
-              "Open Questions",
-              "Decision Log",
-              "Product Requirements"
+              "Prioritize notebook and book sales.",
+              "Simplify custom orders through direct contact.",
+              "Standardize the catalog structure and product data.",
+              "Define the initial scope and document product decisions.",
+              "Evaluate a headless architecture with Tiendanube, pending technical validation on the store."
             ],
             "technologies": [
               "Stakeholder Research",
+              "Catalog Audit",
               "Product Strategy",
               "Requirements Definition"
-            ]
+            ],
+            "metrics": [
+              {
+                "value": "13",
+                "label": "Products audited"
+              },
+              {
+                "value": "6",
+                "label": "Design criteria"
+              },
+              {
+                "value": "16",
+                "label": "Defined requirements"
+              }
+            ],
+            "galleryLayout": "documents",
+            "images": [
+              {
+                "src": "/images/casa-de-papel/casa-de-papel-findings.webp",
+                "alt": "Six stakeholder interview findings and their design implications.",
+                "caption": "Interview Findings — From business needs to design criteria."
+              },
+              {
+                "src": "/images/casa-de-papel/casa-de-papel-catalog.webp",
+                "alt": "Audit of product categories, variants, prices and stock.",
+                "caption": "Catalog Audit — Analysis of the existing catalog."
+              },
+              {
+                "src": "/images/casa-de-papel/casa-de-papel-decisions.webp",
+                "alt": "Record of confirmed decisions and their impact on design.",
+                "caption": "Decision Log — Decisions and traceability."
+              },
+              {
+                "src": "/images/casa-de-papel/casa-de-papel-requirements.webp",
+                "alt": "Purchase, contact, content and catalog requirements.",
+                "caption": "Product Requirements — Defining the functional scope."
+              }
+            ],
+            "galleryDisclosure": "View Discovery & Strategy documentation"
           },
           {
             "id": "information-architecture",
@@ -287,19 +325,44 @@
           {
             "id": "user-flows",
             "eyebrow": "User Flows",
-            "title": "Defining journeys before designing screens",
-            "description": "The main journeys are structured around user intent, distinguishing purchasing, enquiries and exploration.",
+            "title": "Defining user journeys before designing screens",
+            "description": "Building on the information architecture and the requirements established during Discovery, four main user journeys were designed. Each flow considers user decisions, navigation alternatives and possible interaction states before translating them into wireframes.",
             "items": [
-              "Product discovery, product details and shopping cart",
-              "Custom order enquiries",
-              "Exploration of upcoming events",
-              "Contact and general enquiries"
+              "Purchase: product exploration, selection, variants and shopping cart.",
+              "Custom orders: identifying customer needs and initiating contact.",
+              "Agenda: exploring events and handling empty states.",
+              "Brand experience: discovering the project and its handcrafted production process."
             ],
             "technologies": [
               "User Flows",
               "Interaction Design",
+              "Decision Points",
               "E-commerce UX"
-            ]
+            ],
+            "galleryLayout": "documents",
+            "images": [
+              {
+                "src": "/images/casa-de-papel/casa-de-papel-flow-purchase.webp",
+                "alt": "Purchase flow diagram showing product selection and access to checkout.",
+                "caption": "01 — Purchase Experience"
+              },
+              {
+                "src": "/images/casa-de-papel/casa-de-papel-flow-custom-orders.webp",
+                "alt": "User flow diagram for requesting custom orders.",
+                "caption": "02 — Custom Orders"
+              },
+              {
+                "src": "/images/casa-de-papel/casa-de-papel-flow-events.webp",
+                "alt": "User flow diagram for exploring events and activities.",
+                "caption": "03 — Events & Agenda"
+              },
+              {
+                "src": "/images/casa-de-papel/casa-de-papel-flow-brand.webp",
+                "alt": "User flow diagram for discovering the brand and its handcrafted production process.",
+                "caption": "04 — Brand Experience"
+              }
+            ],
+            "galleryDisclosure": "View the four user flows"
           },
           {
             "id": "wireframing",
@@ -312,9 +375,148 @@
               "Layout Design",
               "UX Design"
             ],
-            "image": "/images/casa-de-papel/casa-de-papel-purchase.webp",
-            "alt": "Casa de Papel purchase journey wireframes, from product discovery to shopping cart.",
-            "caption": "Purchase Experience — Desktop wireframes and interaction states."
+            "galleryGroups": [
+              {
+                "id": "purchase",
+                "title": "01 — Purchase Experience",
+                "images": [
+                  {
+                    "src": "/images/casa-de-papel/wireframes/purchase/01-home.webp",
+                    "alt": "Casa de Papel desktop wireframe: Home.",
+                    "caption": "01 — Home"
+                  },
+                  {
+                    "src": "/images/casa-de-papel/wireframes/purchase/02-shop.webp",
+                    "alt": "Casa de Papel desktop wireframe: Shop.",
+                    "caption": "02 — Shop"
+                  },
+                  {
+                    "src": "/images/casa-de-papel/wireframes/purchase/03-product-detail.webp",
+                    "alt": "Casa de Papel desktop wireframe: Product Detail.",
+                    "caption": "03 — Product Detail"
+                  },
+                  {
+                    "src": "/images/casa-de-papel/wireframes/purchase/04-no-variant.webp",
+                    "alt": "Casa de Papel desktop wireframe: No Variant Selected.",
+                    "caption": "04 — No Variant Selected"
+                  },
+                  {
+                    "src": "/images/casa-de-papel/wireframes/purchase/05-out-of-stock.webp",
+                    "alt": "Casa de Papel desktop wireframe: Out of Stock.",
+                    "caption": "05 — Out of Stock"
+                  },
+                  {
+                    "src": "/images/casa-de-papel/wireframes/purchase/06-added-to-cart.webp",
+                    "alt": "Casa de Papel desktop wireframe: Added to Cart.",
+                    "caption": "06 — Added to Cart"
+                  },
+                  {
+                    "src": "/images/casa-de-papel/wireframes/purchase/07-cart.webp",
+                    "alt": "Casa de Papel desktop wireframe: Cart.",
+                    "caption": "07 — Cart"
+                  },
+                  {
+                    "src": "/images/casa-de-papel/wireframes/purchase/08-empty-cart.webp",
+                    "alt": "Casa de Papel desktop wireframe: Empty Cart.",
+                    "caption": "08 — Empty Cart"
+                  }
+                ]
+              },
+              {
+                "id": "custom-orders",
+                "title": "02 — Custom Orders",
+                "images": [
+                  {
+                    "src": "/images/casa-de-papel/wireframes/purchase/01-home.webp",
+                    "alt": "Casa de Papel desktop wireframe: Home.",
+                    "caption": "01 — Home"
+                  },
+                  {
+                    "src": "/images/casa-de-papel/wireframes/custom-orders/02-custom-order.webp",
+                    "alt": "Casa de Papel desktop wireframe: Custom Orders.",
+                    "caption": "02 — Custom Orders"
+                  },
+                  {
+                    "src": "/images/casa-de-papel/wireframes/custom-orders/03-contact.webp",
+                    "alt": "Casa de Papel desktop wireframe: Custom Order Request.",
+                    "caption": "03 — Custom Order Request"
+                  },
+                  {
+                    "src": "/images/casa-de-papel/wireframes/custom-orders/04-validation-error.webp",
+                    "alt": "Casa de Papel desktop wireframe: Validation Error.",
+                    "caption": "04 — Validation Error"
+                  }
+                ]
+              },
+              {
+                "id": "events",
+                "title": "03 — Events & Agenda",
+                "images": [
+                  {
+                    "src": "/images/casa-de-papel/wireframes/purchase/01-home.webp",
+                    "alt": "Casa de Papel desktop wireframe: Home.",
+                    "caption": "01 — Home"
+                  },
+                  {
+                    "src": "/images/casa-de-papel/wireframes/events/02-agenda.webp",
+                    "alt": "Casa de Papel desktop wireframe: Events & Agenda.",
+                    "caption": "02 — Events & Agenda"
+                  },
+                  {
+                    "src": "/images/casa-de-papel/wireframes/events/03-agenda-empty.webp",
+                    "alt": "Casa de Papel desktop wireframe: Empty Agenda.",
+                    "caption": "03 — Empty Agenda"
+                  },
+                  {
+                    "src": "/images/casa-de-papel/wireframes/contact/02-contact.webp",
+                    "alt": "Casa de Papel desktop wireframe: Contact.",
+                    "caption": "04 — Contact"
+                  }
+                ]
+              },
+              {
+                "id": "brand-discovery",
+                "title": "04 — Brand Discovery",
+                "images": [
+                  {
+                    "src": "/images/casa-de-papel/wireframes/purchase/01-home.webp",
+                    "alt": "Casa de Papel desktop wireframe: Home.",
+                    "caption": "01 — Home"
+                  },
+                  {
+                    "src": "/images/casa-de-papel/wireframes/brand-discovery/02-casa-de-papel.webp",
+                    "alt": "Casa de Papel desktop wireframe: Casa de Papel — About the Brand.",
+                    "caption": "02 — Casa de Papel — About the Brand"
+                  },
+                  {
+                    "src": "/images/casa-de-papel/wireframes/purchase/02-shop.webp",
+                    "alt": "Casa de Papel desktop wireframe: Shop.",
+                    "caption": "03 — Shop"
+                  },
+                  {
+                    "src": "/images/casa-de-papel/wireframes/custom-orders/02-custom-order.webp",
+                    "alt": "Casa de Papel desktop wireframe: Custom Orders.",
+                    "caption": "04 — Custom Orders"
+                  }
+                ]
+              },
+              {
+                "id": "contact",
+                "title": "05 — Contact",
+                "images": [
+                  {
+                    "src": "/images/casa-de-papel/wireframes/purchase/01-home.webp",
+                    "alt": "Casa de Papel desktop wireframe: Home.",
+                    "caption": "01 — Home"
+                  },
+                  {
+                    "src": "/images/casa-de-papel/wireframes/contact/02-contact.webp",
+                    "alt": "Casa de Papel desktop wireframe: Contact.",
+                    "caption": "02 — Contact"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "result": {

@@ -3,6 +3,50 @@ import styles from "../ProjectDetails.module.css"
 function CaseStudySection({ section }) {
   if (!section?.title) return null
 
+  const gallery = section.images?.length > 0 ? (
+    <div
+      className={`${styles.caseStudyGallery} ${
+        section.galleryLayout === "documents"
+          ? styles.documentGallery
+          : ""
+      }`}
+    >
+      {section.images.map((image) => (
+        <figure
+          key={image.src}
+          className={styles.caseStudySectionFigure}
+        >
+          {section.galleryLayout === "documents" ? (
+            <a
+              href={image.src}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={styles.documentLink}
+            >
+              <img
+                src={image.src}
+                alt={image.alt || ""}
+                loading="lazy"
+                decoding="async"
+              />
+            </a>
+          ) : (
+            <img
+              src={image.src}
+              alt={image.alt || ""}
+              loading="lazy"
+              decoding="async"
+            />
+          )}
+
+          {image.caption && (
+            <figcaption>{image.caption}</figcaption>
+          )}
+        </figure>
+      ))}
+    </div>
+  ) : null
+
   return (
     <section className={styles.caseStudySection}>
       <div className={styles.caseStudySectionContent}>
@@ -16,6 +60,17 @@ function CaseStudySection({ section }) {
 
         {section.description && (
           <p>{section.description}</p>
+        )}
+
+        {section.metrics?.length > 0 && (
+          <dl className={styles.caseStudyMetrics}>
+            {section.metrics.map((metric) => (
+              <div key={metric.label} className={styles.caseStudyMetric}>
+                <dt>{metric.label}</dt>
+                <dd>{metric.value}</dd>
+              </div>
+            ))}
+          </dl>
         )}
 
         {section.items?.length > 0 && (
@@ -56,26 +111,50 @@ function CaseStudySection({ section }) {
       )}
 
       {section.images?.length > 0 && (
-        <div className={styles.caseStudyGallery}>
-          {section.images.map((image) => (
-            <figure
-              key={image.src}
-              className={styles.caseStudySectionFigure}
+        section.galleryDisclosure ? (
+          <details className={styles.caseStudyDisclosure}>
+            <summary>{section.galleryDisclosure}</summary>
+            {gallery}
+          </details>
+        ) : gallery
+      )}
+      {section.galleryGroups?.length > 0 && (
+        <div className={styles.wireframeGroups}>
+          {section.galleryGroups.map((group) => (
+            <details
+              key={group.id}
+              className={styles.caseStudyDisclosure}
             >
-              <img
-                src={image.src}
-                alt={image.alt || ""}
-                loading="lazy"
-                decoding="async"
-              />
+              <summary>{group.title}</summary>
 
-              {image.caption && (
-                <figcaption>{image.caption}</figcaption>
-              )}
-            </figure>
+              <div className={styles.wireframeGallery}>
+                {group.images.map((image) => (
+                  <figure
+                    key={image.src}
+                    className={styles.caseStudySectionFigure}
+                  >
+                    <a
+                      href={image.src}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={styles.documentLink}
+                    >
+                      <img
+                        src={image.src}
+                        alt={image.alt}
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </a>
+                    <figcaption>{image.caption}</figcaption>
+                  </figure>
+                ))}
+              </div>
+            </details>
           ))}
         </div>
       )}
+
     </section>
   )
 }
