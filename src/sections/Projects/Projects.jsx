@@ -8,12 +8,12 @@ const cardPresentation = {
     name: "Aldo Peña",
     categoryKey: "projects.cards.aldo.category",
     statusKey: "projects.status.inProgress",
-    image: "/images/aldo/aldo_bg_card.png",
+    image: "/images/aldo/aldo-cover.webp",
   },
   equinox: {
     name: "Equinox",
     categoryKey: "projects.cards.equinox.category",
-    image: "/images/equinox/equinox-cover.png",
+    image: "/images/equinox/equinox-cover.webp",
   },
 }
 
